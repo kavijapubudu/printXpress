@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Palette (Dark) -->
+    <color name="colorPrimary">#3498DB</color>
+    <color name="colorPrimaryDark">#1A5276</color>
+    <color name="colorAccent">#F1C40F</color>
+
+    <!-- Liquid & Glass Effects (Dark) -->
+    <color name="liquidBlue">#5DADE2</color>
+    <color name="liquidGreen">#52BE80</color>
+    <color name="colorDanger">#EC7063</color>
+    <color name="glass_white">#1AFFFFFF</color>
+    <color name="glass_border">#33FFFFFF</color>
+    <color name="glass_selected">#4DFFFFFF</color>
+
+    <!-- Semantic Colors (Dark) -->
+    <color name="backgroundColor">#121212</color>
+    <color name="surfaceColor">#1E1E1E</color>
+    <color name="onSurfaceColor">#F8F9FA</color>
+    <color name="textPrimary">#ECF0F1</color>
+    <color name="textSecondary">#BDC3C7</color>
+
+    <!-- Utilities -->
+    <color name="white">#1E1E1E</color>
+    <color name="black">#FFFFFF</color>
+    <color name="search_bg_color">#2C2C2C</color>
+</resources>

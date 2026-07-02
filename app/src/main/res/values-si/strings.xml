@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">PrintXpress</string>
+    <string name="welcome_partner">ඔබේ ඩිජිටල් මුද්‍රණ සහකරු</string>
+    <string name="get_started">ආරම්භ කරන්න</string>
+    <string name="home">මුල් පිටුව</string>
+    <string name="categories">ප්‍රභේද</string>
+    <string name="design">නිර්මාණ</string>
+    <string name="account">ගිණුම</string>
+    <string name="my_orders">මගේ ඇණවුම්</string>
+    <string name="profile">පැතිකඩ</string>
+    <string name="delivery_addresses">බෙදාහැරීමේ ලිපින</string>
+    <string name="saved_designs">සුරැකි නිර්මාණ</string>
+    <string name="order_history">ඇණවුම් ඉතිහාසය</string>
+    <string name="logout">ඉවත් වන්න</string>
+    <string name="customer_support">පාරිභෝගික සහාය</string>
+    <string name="add_to_cart">කරත්තයට එක් කරන්න</string>
+    <string name="checkout_details">ගෙවීමේ විස්තර:</string>
+    <string name="place_order">ඇණවුම් කරන්න</string>
+    <string name="total">මුළු එකතුව</string>
+    <string name="subtotal">උප එකතුව</string>
+    <string name="welcome_back">නැවත සාදරයෙන් පිළිගනිමු</string>
+    <string name="sign_in_continue">මුද්‍රණය දිගටම කරගෙන යාමට ලොග් වන්න</string>
+    <string name="create_account">ගිණුමක් සාදන්න</string>
+    <string name="already_have_account">දැනටමත් ගිණුමක් තිබේද?</string>
+    <string name="dont_have_account">ගිණුමක් නොමැතිද?</string>
+    <string name="register">ලියාපදිංචි වන්න</string>
+    <string name="login">ඇතුල් වන්න</string>
+    <string name="password">මුරපදය</string>
+    <string name="full_name">සම්පූර්ණ නම</string>
+    <string name="phone_number">දුරකථන අංකය</string>
+    <string name="email">විද්‍යුත් තැපෑල</string>
+    <string name="or_login_with">නැතහොත් මේ හරහා ඇතුල් වන්න</string>
+</resources>
